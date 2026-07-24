@@ -1,7 +1,15 @@
-# Hi there 👋
+# Lucas Barake
 
-<a href="https://www.youtube.com/@lucas-barake">
-  <img src="https://img.shields.io/youtube/channel/subscribers/UCPQV5FFSex7jFuMgCD0nEPA" alt="YouTube Channel Subscribers" style="width: 200px;" />
-</a>
+I build open source tools in the Effect ecosystem.
 
-## Check out my [YouTube](https://www.youtube.com/@lucas-barake).
+## Open source
+
+**[effect-form](https://github.com/lucas-barake/effect-form)**  
+A form library built on Effect Schema and Effect Atom.
+
+**[effect-local](https://github.com/lucas-barake/effect-local)**  
+A local first replication engine built on Effect, Automerge, and SQLite, with causal document state, reactive projections, durable command execution, and peer sync.
+
+## Elsewhere
+
+[YouTube](https://www.youtube.com/@lucas-barake)
